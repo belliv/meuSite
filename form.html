@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário</title>
+  <link rel="stylesheet" href="estilos/styles.css">
+  <script src="scripts/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="imagens/imagens.jpg" alt="Logo" class="logo">
+    <nav>
+      <ul class="menu">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="form.html">Formulário</a></li>
+        <li><a href="about.html">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Preencha o formulário</h2>
+    <form id="meuFormulario" action="formAction.html" method="get" onsubmit="return validarFormulario()">
+      <label>Nome:</label>
+      <input type="text" name="nome" id="nome" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" id="email" required>
+
+      <label>Idade:</label>
+      <input type="number" name="idade" id="idade" min="1" max="120" required>
+
+      <label>Mensagem:</label>
+      <textarea name="mensagem" id="mensagem" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 - Desenvolvido por Isabelli Vidal</p>
+  </footer>
+</body>
+</html>
